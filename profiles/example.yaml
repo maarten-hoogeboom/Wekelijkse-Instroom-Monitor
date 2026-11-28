@@ -1,0 +1,33 @@
+profile_id: example
+study_year: 2026
+
+# Geen extra dimensies: []
+# Alleen herkomst: [origin]
+# Herkomst + een universiteitsspecifieke kolom: [origin, studenttype]
+group_columns: []
+
+# Optioneel; niet nodig als core en prior expliciet worden meegegeven.
+# priors_file: priors/prior_2026.xlsx
+data_loader: studielink
+data_loader_config:
+  path: data/corebestand.parquet
+
+applications_model: simple_counts
+applications_config:
+  statuses: [enrolled, requested, withdrawn]
+  variance_scale: 1.0
+
+conversions_model: beta_binomial
+conversions_config:
+  alpha: 1.0
+  beta: 1.0
+  denominator_statuses: [enrolled, requested, withdrawn]
+
+prediction_function: independent_moments
+prediction_config: {}
+posterior_function: normal_normal
+posterior_config: {}
+
+output_format: polars
+store_to_delta: false
+credible_interval: 0.95
