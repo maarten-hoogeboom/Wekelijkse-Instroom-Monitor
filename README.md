@@ -1,11 +1,9 @@
 # Wekelijkse-Instroom-Monitor (Eerstejaars Opleiding)
-Het voorspellen van studenteninstroom vraagt om maatwerk. De informatiebehoefte, datastructuren en besluitvormingsprocessen verschillen per universiteit en faculteit. Zo worden de velden acadplan en subplan binnen de FMG en de FEB verschillend gebruikt. Een model dat voor de ene organisatie goed werkt, is daarom niet zonder meer geschikt voor een andere. Het CEDA-/Npuls-model sluit bijvoorbeeld niet zonder aanpassingen aan op de specifieke wensen van de FEB. Ook het FEB-model vraagt om aanpassingen voordat het bij andere faculteiten, zoals de FMG, kan worden ingezet.
+Het voorspellen van de studenteninstroom vraagt om maatwerk. De informatiebehoefte, datastructuren en besluitvormingsprocessen verschillen per universiteit en faculteit. Er is daarom geen one-size-fits-all-oplossing. Een model dat voor de ene toepassing is ontwikkeld, sluit niet zonder aanpassingen aan op de wensen van een andere universiteit of faculteit.
 
-Tegelijkertijd hebben deze toepassingen veel gemeen. Ze gebruiken deels vergelijkbare gegevens en doorlopen vergelijkbare verwerkingsstappen, zoals het inlezen en valideren van data, het koppelen van opleidingen en tracks en het samenvoegen van modeluitkomsten. Daardoor overlapt ook een deel van de Python-code waarmee deze toepassingen worden gebouwd.
+Tegelijkertijd zijn er duidelijke overeenkomsten tussen verschillende toepassingen. Ze werken met deels vergelijkbare gegevens en voeren vergelijkbare verwerkingsstappen uit. Daardoor is er ook overlap in de Python-code die voor deze toepassingen wordt gebruikt.
 
-Het SID-framework richt zich op dit herbruikbare deel. Het biedt een gedeelde technische basis voor dataverwerking en terugkerende taken, terwijl universiteiten en faculteiten hun eigen modellen, aannames en dashboards kunnen blijven gebruiken. Het framework schrijft dus geen uniforme voorspelmethode voor, maar maakt het mogelijk om verschillende maatwerkoplossingen efficiënter en consistenter te ontwikkelen en te onderhouden.
-
-De huidige Python-implementatie gebruikt de packagenaam wim_framework.
+Het WIM-framework richt zich op het herbruikbare deel van deze Python-code. Het biedt een gedeelde technische basis voor het verwerken van gegevens en het uitvoeren van terugkerende taken, terwijl universiteiten en faculteiten ruimte houden om hun eigen modellen, aannames en dashboards in te richten. Het framework is dus een middel om verschillende maatwerkoplossingen efficiënter en consistenter te ontwikkelen en te onderhouden.
 
 
 
