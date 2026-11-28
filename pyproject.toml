@@ -1,0 +1,9 @@
+[project]
+name = "wekelijkse-instroom-monitor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "polars>=2.2.0",
+]
