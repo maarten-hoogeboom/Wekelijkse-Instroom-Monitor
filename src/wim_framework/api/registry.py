@@ -32,8 +32,8 @@ class Registry:
     def __contains__(self, name):
         return name in self._entries
 
-    register_loader = register
-    register_model = register
+    register_loader = register #NOT USED
+    register_model = register #NOT USED
     register_function = register
     get_loader = get
     get_model = get
@@ -43,7 +43,7 @@ class Registry:
     list_functions = list
 
 
-class LoaderRegistry(Registry):
+class LoaderRegistry(Registry): #NOT USED
     def __init__(self):
         super().__init__("Loader")
 
@@ -58,7 +58,7 @@ class ConversionsModelRegistry(Registry):
         super().__init__("Conversions model/function")
 
 
-loader_registry = LoaderRegistry()
+loader_registry = LoaderRegistry() #NOT USED
 applications_registry = ApplicationsModelRegistry()
 conversions_registry = ConversionsModelRegistry()
 predictions_registry = Registry("Prediction function")
@@ -66,14 +66,11 @@ posterior_registry = Registry("Posterior function")
 
 
 def _register_defaults():
-    from wim_framework.data.loaders import StudielinkLoader, WeeklyCountsLoader
     from wim_framework.applications.model import SimpleApplicationsModel
     from wim_framework.conversions.model import BetaBinomialConversions
     from wim_framework.predictions.combiner import combine_independent_moments
     from wim_framework.posterior.normal_normal import combine_normal_normal
 
-    loader_registry.register_loader("studielink", StudielinkLoader)
-    loader_registry.register_loader("weekly_counts", WeeklyCountsLoader)
     applications_registry.register_model("simple_counts", SimpleApplicationsModel)
     conversions_registry.register_model("beta_binomial", BetaBinomialConversions)
     predictions_registry.register_function("independent_moments", combine_independent_moments)
