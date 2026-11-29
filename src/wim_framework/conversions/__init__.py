@@ -1,8 +1,8 @@
 from .schema import ConversionRateSchema, validate_conversion_rates
-from .model import BaseConversionsModel, BetaBinomialConversions, HierarchicalBinomialConversions
+from .model import BaseConversionsModel, BetaBinomialConversions
 from .forecast import forecast_conversions
 
 __all__ = [
     "ConversionRateSchema", "validate_conversion_rates", "BaseConversionsModel",
-    "BetaBinomialConversions", "HierarchicalBinomialConversions", "forecast_conversions",
+    "BetaBinomialConversions", "forecast_conversions",
 ]

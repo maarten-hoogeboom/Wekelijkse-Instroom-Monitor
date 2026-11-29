@@ -7,6 +7,9 @@ Het WIM-framework richt zich op het herbruikbare deel van deze Python-code. Het 
 
 
 
+
+[![Bekijk de documentatie](doc/WIM_Framework_visual.png)](doc/WIM_Framework_visual.pdf)
+
 ## Installatie
 
 Python 3.12:

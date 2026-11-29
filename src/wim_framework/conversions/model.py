@@ -59,12 +59,4 @@ class BetaBinomialConversions(BaseConversionsModel):
         return validate_conversion_rates(result, group_columns).sort(keys)
 
 
-class HierarchicalBinomialConversions(BaseConversionsModel):
-    """Compatibiliteitsklasse; geen schijnimplementatie van een hiërarchisch model."""
 
-    def __init__(self, **kwargs):
-        self.config = kwargs
-
-    def forecast(self, data, *, group_columns=(), **kwargs):
-        validate_wim_corebestand(data, group_columns)
-        raise NotImplementedError("Lever een echte hiërarchische conversie-implementatie aan")

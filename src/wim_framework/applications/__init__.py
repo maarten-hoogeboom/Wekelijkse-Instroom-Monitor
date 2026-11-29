@@ -1,8 +1,8 @@
 from .schema import ApplicationsSchema, validate_applications
-from .model import BaseApplicationsModel, SimpleApplicationsModel, HierarchicalBayesianApplications
+from .model import BaseApplicationsModel, SimpleApplicationsModel
 from .forecast import forecast_applications
 
 __all__ = [
     "ApplicationsSchema", "validate_applications", "BaseApplicationsModel",
-    "SimpleApplicationsModel", "HierarchicalBayesianApplications", "forecast_applications",
+    "SimpleApplicationsModel", "forecast_applications",
 ]

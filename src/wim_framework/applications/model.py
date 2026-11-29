@@ -48,12 +48,3 @@ class SimpleApplicationsModel(BaseApplicationsModel):
         return validate_applications(result, group_columns).sort(keys)
 
 
-class HierarchicalBayesianApplications(BaseApplicationsModel):
-    """Compatibiliteitsklasse; registreer een eigen Bayesian implementatie."""
-
-    def __init__(self, **kwargs):
-        self.config = kwargs
-
-    def forecast(self, data, *, group_columns=(), **kwargs):
-        validate_wim_corebestand(data, group_columns)
-        raise NotImplementedError("Lever een echte Bayesiaanse application-implementatie aan")
