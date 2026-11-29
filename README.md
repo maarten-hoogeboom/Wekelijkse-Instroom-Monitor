@@ -13,11 +13,12 @@ Het WIM-framework richt zich op het herbruikbare deel van deze Python-code. Het 
 ## Installatie
 
 Python 3.12:
-
 ```bash
-pip install komt er aan
+pip install --//--
 ```
 
+> [!WARNING]
+> WIP (Het werkt nog niet)
 
 
 ## Contracten
@@ -58,31 +59,10 @@ geen fictieve coretellingen of toekomstprognoses aangemaakt.
 ## Gebruik
 
 ```python
-import polars as pl
-from wim_framework.api import forecast_pipeline
-from wim_framework.profiles import ForecastProfile
-from wim_framework.prior import load_prior_tables, add_trackgroup_id
-
-profile = ForecastProfile(
-    profile_id="faculty",
-    study_year=2026,
-    group_columns=["origin"],
-)
-
-# Deze prior moet óók een origin-kolom hebben: één prior per groep/herkomst.
-prior, mapping = load_prior_tables("priors/prior_2026.xlsx", profile.group_columns)
-core = pl.read_parquet("data/corebestand.parquet")
-if "trackgroup_id" not in core.columns:
-    core = add_trackgroup_id(core, mapping, profile.group_columns)
-
-result = forecast_pipeline(core=core, prior=prior, profile=profile)
-print(result.applications)
-print(result.conversion_rates)
-print(result.model_prediction)
-print(result.posterior)
+print("Hello Wolrd")
 ```
 
-## Priors en alias-ID's
+<!-- ## Priors en alias-ID's
 
 Een ruwe prior heeft minimaal:
 `study_year, program_id, fixus, track_id_type, track_id, prior_mean, prior_var`,
@@ -164,4 +144,4 @@ het generieke schema valideert het bereik en de unieke sleutel, niet volledighei
 
 `HierarchicalBayesianApplications` en `HierarchicalBinomialConversions` zijn
 alleen expliciete compatibiliteitsstubs, niet standaard geregistreerd en niet
-bedoeld als werkende Bayesiaanse modellen.
+bedoeld als werkende Bayesiaanse modellen. -->
