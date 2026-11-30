@@ -5,9 +5,6 @@ Tegelijkertijd zijn er duidelijke overeenkomsten tussen verschillende toepassing
 
 Het WIM-framework richt zich op het herbruikbare deel van deze Python-code. Het biedt een gedeelde technische basis voor het verwerken van gegevens en het uitvoeren van terugkerende taken, terwijl universiteiten en faculteiten ruimte houden om hun eigen modellen, aannames en dashboards in te richten. Het framework is dus een middel om verschillende maatwerkoplossingen efficiënter en consistenter te ontwikkelen en te onderhouden.
 
-
-
-
 [![Bekijk de documentatie](doc/WIM_Framework_visual.png)](doc/WIM_Framework_visual.pdf)
 
 ## Installatie

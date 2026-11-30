@@ -52,6 +52,7 @@ corebestand = pl.DataFrame({
     ],
     "fixus": [False, True, False, True, False, False, True, False, True, False],
     "origin": ["NL", "EEA", "nonEEA", "NL", "EEA", "nonEEA", "NL", "EEA", "nonEEA", "NL"],
+    "status": ["enrolled"] * 10,
     "count": [100, 50, 95, 75, 30, 120, 80, 60, 40, 110],
     "acadplan": ["ACAD001", "ACAD002", "ACAD001", "ACAD003", "ACAD004", "ACAD005", "ACAD006", "ACAD007", "ACAD008", "ACAD009"],
     "subplan_id": [101, 201, 101, 301, 401, 501, 601, 701, 801, 901],

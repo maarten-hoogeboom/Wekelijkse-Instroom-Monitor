@@ -50,25 +50,6 @@ def prior_to_track_tables(prior: pl.DataFrame, group_columns=()) -> tuple[pl.Dat
     return trackgroups, mapping
 
 
-def load_prior_tables(path: str | Path, group_columns=()) -> tuple[pl.DataFrame, pl.DataFrame]:
-    path = Path(path)
-    if not path.is_file():
-        raise FileNotFoundError(f"Prior-bestand niet gevonden: {path}")
-    suffix = path.suffix.lower()
-    if suffix in (".xlsx", ".xls"):
-        df = pl.read_excel(path)
-    elif suffix == ".csv":
-        df = pl.read_csv(path)
-    elif suffix == ".parquet":
-        df = pl.read_parquet(path)
-    else:
-        raise ValueError(f"Ongesteund prior-formaat: {suffix}")
-    # Ook een reeds genormaliseerd prior-bestand is toegestaan.
-    if "trackgroup_id" in df.columns and "track_id" not in df.columns:
-        return validate_trackgroups(df, group_columns), pl.DataFrame(schema=MAPPING_DTYPES)
-    return prior_to_track_tables(df, group_columns)
-
-
 def add_trackgroup_id(core: pl.DataFrame, tracks: pl.DataFrame, group_columns=()) -> pl.DataFrame:
     """Koppel aliases over studiejaren heen; niet-gematchte rijen vallen af.
 

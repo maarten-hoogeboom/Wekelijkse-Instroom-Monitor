@@ -1,0 +1,11 @@
+study_year,type_he,faculty,program_id,program,track_id_type,track_id,track,fixus,prior_mean,prior_var
+2024,B,FEB,1001,Bedrijfskunde,acadplan,NL;NL_2,Track A,false,350.0,50.0
+2024,M,FEB,1002,MBA,acadplan,ACAD002,Track B,true,150.0,30.0
+2024,B,FEB,1001,Business Analytics,acadplan,EN,Track A,false,350.0,50.0
+2024,M,FNWI,2001,Informatica,acadplan,ACAD003,Track C,true,300.0,40.0
+2024,B,FNWI,2002,Physics,acadplan,ACAD004,Track D,false,250.0,35.0
+2024,B,FEB,1003,Commerciële Economie,acadplan,ACAD005,Track E,false,300.0,40.0
+2024,M,FNWI,2003,AI Master,acadplan,ACAD006,Track F,true,200.0,30.0
+2024,B,LAW,3001,Law,acadplan,ACAD007,Track G,false,100.0,20.0
+2025,M,LAW,3002,Corporate Law,acadplan,ACAD008,Track H,true,120.0,25.0
+2026,B,FEB,1004,Economics,acadplan,ACAD009,Track I,false,280.0,45.0

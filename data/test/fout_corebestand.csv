@@ -1,0 +1,11 @@
+vcode,study_year,institution_id,faculty,type_he,program_id,program,fixus,origin,count,acadplan,subplan_id
+1,2024,UvA,FEB,B,1001,Bedrijfskunde,false,NL,100,ACAD001,101
+5,2024,UvA,FEB,M,1002,MBA,true,EEA,50,ACAD002,201
+10,2024,UvA,FEB,B,1001,Bedrijfskunde,false,nonEEA,95,ACAD001,101
+15,2024,UvA,FNWI,M,2001,Informatica,true,NL,75,ACAD003,301
+20,2024,UvA,FNWI,B,2002,Physics,false,EEA,30,ACAD004,401
+25,2025,UvA,FEB,B,1003,Commerciële Economie,false,nonEEA,120,ACAD005,501
+30,2025,UvA,FNWI,M,2003,AI Master,true,NL,80,ACAD006,601
+35,2025,UvA,LAW,B,3001,Law,false,EEA,60,ACAD007,701
+40,2025,UvA,LAW,M,3002,Corporate Law,true,nonEEA,40,ACAD008,801
+45,2026,UvA,FEB,B,1004,Economics,false,NL,110,ACAD009,901
