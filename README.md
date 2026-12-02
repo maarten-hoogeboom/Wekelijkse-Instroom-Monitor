@@ -13,9 +13,6 @@ Het WIM-framework richt zich op het herbruikbare deel van deze Python-code. Het 
 > [!NOTE]
 > In 2025 heeft de Radboud Universiteit, in samenwerking met CEDA, een framework ontwikkeld voor het voorspellen van de studenteninstroom. De code en documentatie zijn beschikbaar in de [GitHub-repository van CEDA](https://github.com/cedanl/studentprognose).
 
-Onder de vlag van het [AI4Business Lab](https://ai4business.uva.nl/) werd binnen de Faculteit Economie en Bedrijfskunde (FEB) van de Universiteit van Amsterdam een project gestart om deze aanpak ook binnen de FEB toe te passen. Hoewel de methode een waardevol vertrekpunt vormde, bleken er enkele praktische beperkingen.
-
-
 Begin 2025 is binnen de Faculteit Economie en Bedrijfskunde (FEB) van de Universiteit van Amsterdam een project gestart, in samenwerking met [AI4Business](https://ai4business.uva.nl/). Het oorspronkelijke doel was om het ontwikkelde [Radboud/CEDA model](https://github.com/cedanl/studentprognose) te implementeren. Hoewel het [Radboud/CEDA model](https://github.com/cedanl/studentprognose) een erg waardevol vertrekpunt vormde, bleken er enkele praktische beperkingen.
 
 
@@ -27,7 +24,7 @@ Daarnaast bestond de behoefte om prognoses te maken voor opleidingen en tracks w
 Daarom is binnen de FEB een eigen prognosemodel ontwikkeld, waarin verschillende methoden worden gecombineerd om de instroom op verschillende momenten in het aanmeldseizoen te voorspellen. Dit model is inmiddels geïmplementeerd en gekoppeld aan een dashboard. Voor een verdere beschrijving van de meest recente implementatie wordt verwezen naar de [masterscriptie van Roel Lust](doc/Roel_Thesis.pdf).
 
 >[!IMPORTANT]
-> De code in deze repository bevat niet het mdoel dat binnen de FEB is ontwikkeld. Dit model is eigendom van de FEB en kan daarom niet openbaar worden gedeeld (helaas). Deze repository bevat uitsluitend het WIM-framework
+> De code in deze repository bevat niet het model dat binnen de FEB is ontwikkeld. Dit model is eigendom van de FEB en kan daarom niet openbaar worden gedeeld (helaas). Deze repository bevat uitsluitend het WIM-framework
 
 
 
