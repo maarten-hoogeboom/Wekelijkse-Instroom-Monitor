@@ -23,14 +23,11 @@ Daarnaast bestond de behoefte om prognoses te maken voor opleidingen en tracks w
 
 Daarom is binnen de FEB een eigen prognosemodel ontwikkeld, waarin verschillende methoden worden gecombineerd om de instroom op verschillende momenten in het aanmeldseizoen te voorspellen. Dit model is inmiddels geïmplementeerd en gekoppeld aan een dashboard. Voor een verdere beschrijving van de meest recente implementatie wordt verwezen naar de [masterscriptie van Roel Lust](doc/Roel_Thesis.pdf).
 
+![WIM Framework](doc/FEB_Dashboard_RoelLust.png)
+
+
 >[!IMPORTANT]
 > De code in deze repository bevat niet het model dat binnen de FEB is ontwikkeld. Dit model is eigendom van de FEB en kan daarom niet openbaar worden gedeeld (helaas). Deze repository bevat uitsluitend het WIM-framework
-
-<figure>
-  <img src="doc/FEB_Dashboard_RoelLust.png" alt="WIM Framework" width="700">
-  <figcaption><em>Impressie FEB Dashboard uit de master scriptie van Roel Lust</em></figcaption>
-</figure>
-
 
 
 Het Wekelijkse-Instroom-Monitor (WIM)-framework bouwt voort op de technische ervaring die tijdens dit project is opgedaan. Het richt zich op het herbruikbare deel van de ontwikkelde Python-code, zodat ook andere universiteiten en faculteiten hun eigen prognosemodellen kunnen ontwikkelen op basis van een gedeelde technische basis.
