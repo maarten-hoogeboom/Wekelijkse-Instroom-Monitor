@@ -26,6 +26,11 @@ Daarom is binnen de FEB een eigen prognosemodel ontwikkeld, waarin verschillende
 >[!IMPORTANT]
 > De code in deze repository bevat niet het model dat binnen de FEB is ontwikkeld. Dit model is eigendom van de FEB en kan daarom niet openbaar worden gedeeld (helaas). Deze repository bevat uitsluitend het WIM-framework
 
+<figure>
+  <img src="doc/FEB_Dashboard_RoelLust.png" alt="WIM Framework" width="700">
+  <figcaption><em>Impressie FEB Dashboard uit de master scriptie van Roel Lust</em></figcaption>
+</figure>
+
 
 
 Het Wekelijkse-Instroom-Monitor (WIM)-framework bouwt voort op de technische ervaring die tijdens dit project is opgedaan. Het richt zich op het herbruikbare deel van de ontwikkelde Python-code, zodat ook andere universiteiten en faculteiten hun eigen prognosemodellen kunnen ontwikkelen op basis van een gedeelde technische basis.
@@ -44,3 +49,4 @@ pip install --//--
 > [!WARNING]
 > WIP (Het werkt nog niet)
 
+https://github.com/maarten-hoogeboom/Wekelijkse-Instroom-Monitor
